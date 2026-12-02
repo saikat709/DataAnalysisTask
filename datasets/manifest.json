@@ -1,0 +1,112 @@
+[
+  {
+    "uci_id": 9,
+    "name": "Auto MPG",
+    "short_name": "AutoMPG",
+    "slug": "auto_mpg",
+    "file": "auto_mpg.csv",
+    "target_col": "mpg",
+    "num_samples": 392,
+    "num_features": 7,
+    "repository_url": "https://archive.ics.uci.edu/dataset/9/auto+mpg"
+  },
+  {
+    "uci_id": 165,
+    "name": "Concrete Compressive Strength",
+    "short_name": "Concrete",
+    "slug": "concrete_strength",
+    "file": "concrete_strength.csv",
+    "target_col": "Concrete compressive strength",
+    "num_samples": 1030,
+    "num_features": 8,
+    "repository_url": "https://archive.ics.uci.edu/dataset/165/concrete+compressive+strength"
+  },
+  {
+    "uci_id": 186,
+    "name": "Wine Quality",
+    "short_name": "WineQuality",
+    "slug": "wine_quality",
+    "file": "wine_quality.csv",
+    "target_col": "quality",
+    "num_samples": 6497,
+    "num_features": 11,
+    "repository_url": "https://archive.ics.uci.edu/dataset/186/wine+quality"
+  },
+  {
+    "uci_id": 189,
+    "name": "Parkinsons Telemonitoring",
+    "short_name": "Parkinsons",
+    "slug": "parkinsons_telemonitoring",
+    "file": "parkinsons_telemonitoring.csv",
+    "target_col": "total_UPDRS",
+    "num_samples": 5875,
+    "num_features": 19,
+    "repository_url": "https://archive.ics.uci.edu/dataset/189/parkinsons+telemonitoring"
+  },
+  {
+    "uci_id": 242,
+    "name": "Energy Efficiency",
+    "short_name": "EnergyEff",
+    "slug": "energy_efficiency",
+    "file": "energy_efficiency.csv",
+    "target_col": "Y1",
+    "num_samples": 768,
+    "num_features": 8,
+    "repository_url": "https://archive.ics.uci.edu/dataset/242/energy+efficiency"
+  },
+  {
+    "uci_id": 291,
+    "name": "Airfoil Self-Noise",
+    "short_name": "Airfoil",
+    "slug": "airfoil_self_noise",
+    "file": "airfoil_self_noise.csv",
+    "target_col": "scaled-sound-pressure",
+    "num_samples": 1503,
+    "num_features": 5,
+    "repository_url": "https://archive.ics.uci.edu/dataset/291/airfoil+self+noise"
+  },
+  {
+    "uci_id": 294,
+    "name": "Combined Cycle Power Plant",
+    "short_name": "PowerPlant",
+    "slug": "power_plant",
+    "file": "power_plant.csv",
+    "target_col": "PE",
+    "num_samples": 9568,
+    "num_features": 4,
+    "repository_url": "https://archive.ics.uci.edu/dataset/294/combined+cycle+power+plant"
+  },
+  {
+    "uci_id": 477,
+    "name": "Real Estate Valuation",
+    "short_name": "RealEstate",
+    "slug": "real_estate",
+    "file": "real_estate.csv",
+    "target_col": "Y house price of unit area",
+    "num_samples": 414,
+    "num_features": 6,
+    "repository_url": "https://archive.ics.uci.edu/dataset/477/real+estate+valuation+data+set"
+  },
+  {
+    "uci_id": 374,
+    "name": "Appliances Energy Prediction",
+    "short_name": "Appliances",
+    "slug": "appliances_energy",
+    "file": "appliances_energy.csv",
+    "target_col": "Appliances",
+    "num_samples": 19735,
+    "num_features": 27,
+    "repository_url": "https://archive.ics.uci.edu/dataset/374/appliances+energy+prediction"
+  },
+  {
+    "uci_id": 1,
+    "name": "Abalone",
+    "short_name": "Abalone",
+    "slug": "abalone",
+    "file": "abalone.csv",
+    "target_col": "Rings",
+    "num_samples": 4177,
+    "num_features": 7,
+    "repository_url": "https://archive.ics.uci.edu/dataset/1/abalone"
+  }
+]

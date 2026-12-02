@@ -47,13 +47,13 @@ def evaluate_all(test_size: float = 0.2, random_state: int = 42) -> dict[str, pd
 def print_metric_table(title: str, df: pd.DataFrame, floatfmt: str = ".4f") -> None:
     """Pretty-print a DataFrame where rows are algorithms and columns are datasets."""
     print(f"\n=== {title} (Rows: Algorithms | Columns: Datasets) ===")
-    formatted = df.map(lambda v: f"{v:{floatfmt}}")
     print(
         tabulate(
-            formatted,
+            df,
             headers="keys",
             tablefmt="grid",
             showindex=True,
+            floatfmt=floatfmt,
         )
     )
 
